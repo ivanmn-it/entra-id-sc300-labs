@@ -28,7 +28,7 @@ Estaban activados. No se pueden usar a la vez que el acceso condicional, así qu
 
 ### 2. Ver qué directivas había
 
-Protección → Acceso condicional → Directivas. No había ninguna: en lugar de una lista aparece una pantalla de bienvenida con ejemplos.
+Entra ID → Acceso condicional → Directivas. No había ninguna: en lugar de una lista aparece una pantalla de bienvenida con ejemplos.
 
 ![Pantalla de directivas sin ninguna directiva](img/ca-03-directivas-actuales.png)
 
@@ -56,7 +56,7 @@ Le asigné el rol de Administrador del departamento de soporte técnico, como en
 
 ### 5. Crear la directiva
 
-Protección → Acceso condicional → Directivas → Nueva directiva. La llamé `CA-Admins-MFA`.
+Entra ID → Acceso condicional → Directivas → Nueva directiva. La llamé `CA-Admins-MFA`.
 
 En usuarios incluí los roles de administrador que quería proteger, entre ellos Administrador global y el del departamento de soporte técnico.
 
