@@ -32,7 +32,8 @@ Voy marcando aquí a medida que los termino.
 - [x] [Identidades externas (B2B)](01-identidades/identidades-externas-b2b.md)
 - [x] [Roles de administrador y mínimo privilegio](01-identidades/roles-administrador.md)
 - [x] [Restablecimiento de contraseña de autoservicio (SSPR)](02-autenticacion-acceso/sspr-restablecimiento-contrasena.md)
-- [x] [Acceso condicional: MFA para administradores](acceso-condicional-mfa-administradores.md) 
+- [x] [Acceso condicional: MFA para administradores](acceso-condicional-mfa-administradores.md)
+- [x] [Acceso condicional: bloqueo por ubicación](acceso-condicional-bloqueo-ubicacion.md) 
 
 ## Contacto
 
