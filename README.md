@@ -33,7 +33,8 @@ Voy marcando aquí a medida que los termino.
 - [x] [Roles de administrador y mínimo privilegio](01-identidades/roles-administrador.md)
 - [x] [Restablecimiento de contraseña de autoservicio (SSPR)](02-autenticacion-acceso/sspr-restablecimiento-contrasena.md)
 - [x] [Acceso condicional: MFA para administradores](acceso-condicional-mfa-administradores.md)
-- [x] [Acceso condicional: bloqueo por ubicación](acceso-condicional-bloqueo-ubicacion.md) 
+- [x] [Acceso condicional: bloqueo por ubicación](acceso-condicional-bloqueo-ubicacion.md)
+- [x] [PIM: roles con activación temporal y aprobación](pim-roles-aptos-activacion-aprobacion.md) 
 
 ## Contacto
 
