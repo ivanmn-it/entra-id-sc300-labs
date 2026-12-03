@@ -7,4 +7,4 @@
 | Acceso condicional: bloqueo por ubicación | P1 | hecho |
 | Acceso condicional: exigir dispositivo conforme | P1 | pendiente |
 | Métodos sin contraseña (Authenticator, FIDO2) | Free / P1 | pendiente |
-| Identity Protection: políticas de riesgo | P2 | pendiente |
+| Identity Protection: políticas de riesgo | P2 | hecho |
