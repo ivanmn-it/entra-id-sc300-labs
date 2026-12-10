@@ -144,8 +144,6 @@ El usuario salió del grupo también al instante.
 
 **Los avisos muestran la hora en GMT.** Los avisos de la solicitud y de la aprobación llevan la hora GMT, y en España hay una hora de diferencia.
 
-**Las pantallas mezclan idiomas.** El portal de administración del paquete salió en inglés y Mi acceso, en español.
-
 **El efecto fue inmediato, a diferencia de la revisión de acceso.** El usuario entró y salió del grupo al instante, mientras que en la revisión de acceso la retirada tardó más de cinco horas.
 
 ## Qué haría distinto en un entorno real
