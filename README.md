@@ -38,6 +38,7 @@ Voy marcando aquí a medida que los termino.
 - [x] [Identity Protection: políticas de riesgo](identity-protection-riesgo.md)
 - [x] [Revisiones de acceso a grupos](revisiones-acceso.md)
 - [x] [Gestión de derechos: paquetes de acceso](gestion-derechos-paquete-acceso.md)
+- [x] [Términos de uso](terminos-de-uso.md) 
 
 ## Contacto
 
