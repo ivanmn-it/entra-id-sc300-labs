@@ -2,7 +2,7 @@
 
 | Laboratorio | Licencia | Estado |
 |---|---|---|
-| Registro de una aplicación y permisos de API | Free | pendiente |
-| Aplicación empresarial con SSO (SAML u OIDC) | Free / P1 | pendiente |
+| Registro de una aplicación y permisos de API | hecho |
+| Aplicación empresarial con SSO (SAML u OIDC) | hecho |
 | Flujo de consentimiento de administrador | Free | pendiente |
 | Identidades administradas | Free | pendiente |
