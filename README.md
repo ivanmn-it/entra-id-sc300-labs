@@ -39,7 +39,7 @@ Voy marcando aquí a medida que los termino.
 - [x] [Revisiones de acceso a grupos](revisiones-acceso.md)
 - [x] [Gestión de derechos: paquetes de acceso](gestion-derechos-paquete-acceso.md)
 - [x] [Términos de uso](terminos-de-uso.md) 
-
+- [x] [Aplicación registrada con OIDC: asignación por grupo y consentimiento de administrador](aplicacion-oidc-asignacion-consentimiento.md) 
 ## Contacto
 
 - LinkedIn: [Mi perfil](https://www.linkedin.com/in/ivanmn)
